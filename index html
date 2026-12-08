@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suliman | Shadow Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">SULIMAN<span>.</span></a>
+
+    <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About Me</a>
+    </nav>
+</header>
+
+<main class="hero">
+
+    <div class="hero-content">
+        <p class="eyebrow">SYSTEM INITIALIZED // WELCOME</p>
+
+        <h1>
+            HELLO,<br>
+            I'M <span>SULIMAN</span>
+        </h1>
+
+        <h2>PUTRA RUSLI</h2>
+
+        <p class="role">
+            STUDENT <span>|</span> SPORTS ENTHUSIAST
+        </p>
+
+        <p class="description">
+            Saya adalah Suliman Putra Rusli, berasal dari
+            Nusa Tenggara Timur (NTT). Saya memiliki
+            semangat untuk terus belajar, mencoba hal baru,
+            dan mengembangkan potensi diri.
+        </p>
+
+        <div class="buttons">
+            <a href="about.html" class="primary-btn">
+                DISCOVER ME ↗
+            </a>
+
+            <a href="#identity" class="secondary-btn">
+                MY IDENTITY
+            </a>
+        </div>
+
+        <div class="system-status">
+            <span class="online"></span>
+            SYSTEM ONLINE
+            <span class="line"></span>
+            PLAYER 001
+        </div>
+    </div>
+
+    <div class="hero-visual">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+
+        <div class="image-frame">
+            <img src="img/profile.jpg" alt="Foto Suliman Putra Rusli">
+        </div>
+
+        <div class="floating-label">
+            <span>PLAYER PROFILE</span>
+            <h3>SULIMAN</h3>
+            <p>SHADOW LEVEL 01</p>
+        </div>
+    </div>
+
+</main>
+
+<section class="identity" id="identity">
+    <p class="eyebrow">PLAYER INFORMATION</p>
+    <h2>MY <span>IDENTITY</span></h2>
+
+    <div class="identity-grid">
+
+        <div class="identity-card">
+            <span>01 / NAME</span>
+            <h3>Suliman Putra Rusli</h3>
+        </div>
+
+        <div class="identity-card">
+            <span>02 / ORIGIN</span>
+            <h3>Nusa Tenggara Timur</h3>
+        </div>
+
+        <div class="identity-card">
+            <span>03 / STATUS</span>
+            <h3>Student</h3>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <h3>SULIMAN<span>.</span></h3>
+    <p>EVERY LEGEND STARTS FROM ZERO.</p>
+    <small>© 2026 Suliman Putra Rusli</small>
+</footer>
+
+</body>
+</html>
